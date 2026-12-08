@@ -1,0 +1,16 @@
+model,family,provider,price_in_1m,price_out_1m,valid_from,valid_to,confidence,source,note
+gpt-3.5-turbo-0301,gpt-3.5-turbo,OpenAI,2.00,2.00,2023-01-01,2023-06-12,high,https://openai.com/index/introducing-chatgpt-and-whisper-apis/,Launch price $0.002 per 1K tokens (input and output)
+gpt-3.5-turbo-0301,gpt-3.5-turbo,OpenAI,1.50,2.00,2023-06-13,9999-12-31,medium,https://community.openai.com/t/gpt-3-5-turbo-0613-function-calling-16k-context-window-and-lower-prices/263263,25% input cut on GPT-3.5 Turbo effective 2023-06-13; applying it to the 0301 snapshot is an assumption
+gpt-3.5-turbo-0613,gpt-3.5-turbo,OpenAI,1.50,2.00,2023-01-01,9999-12-31,high,https://openai.com/index/function-calling-and-other-api-updates,$0.0015 per 1K input / $0.002 per 1K output
+gpt-3.5-turbo-0125,gpt-3.5-turbo,OpenAI,0.50,1.50,2023-01-01,9999-12-31,high,https://developers.openai.com/api/docs/pricing.md,
+gpt-4-0314,gpt-4,OpenAI,30.00,60.00,2023-01-01,9999-12-31,high,https://techcrunch.com/2023/11/06/openai-launches-gpt-4-turbo-and-launches-fine-tuning-program-for-gpt-4,GPT-4 8K context: $0.03 / $0.06 per 1K
+gpt-4-1106-preview,gpt-4-turbo,OpenAI,10.00,30.00,2023-01-01,9999-12-31,high,https://community.openai.com/t/first-openai-devday-summarised/476053,GPT-4 Turbo at DevDay: $0.01 / $0.03 per 1K
+gpt-4-0125-preview,gpt-4-turbo,OpenAI,10.00,30.00,2023-01-01,9999-12-31,medium,https://Openai.com/pricing,GPT-4 Turbo family price; this snapshot not listed by name in the sources found
+gpt-4-turbo-2024-04-09,gpt-4-turbo,OpenAI,10.00,30.00,2023-01-01,9999-12-31,high,https://Openai.com/pricing,
+gpt-4o-2024-05-13,gpt-4o,OpenAI,5.00,15.00,2023-01-01,9999-12-31,high,https://community.openai.com/t/introducing-structured-outputs/896022/1,08-06 snapshot is 50% / 33% cheaper than 05-13 ($2.50 / $10)
+gpt-4o-2024-08-06,gpt-4o,OpenAI,2.50,10.00,2023-01-01,9999-12-31,high,https://community.openai.com/t/introducing-structured-outputs/896022/1,
+gpt-4o-2024-11-20,gpt-4o,OpenAI,2.50,10.00,2023-01-01,9999-12-31,medium,https://developers.openai.com/docs/models/gpt-4o,Listed as a gpt-4o snapshot on a page priced $2.50 / $10
+gpt-4o-mini-2024-07-18,gpt-4o-mini,OpenAI,0.15,0.60,2023-01-01,9999-12-31,high,https://www.itpro.com/technology/artificial-intelligence/everything-you-need-to-know-about-openais-gpt-4o-updates-including-pricing-changes-and-new-features,
+gpt-4.1-mini-2025-04-14,gpt-4.1-mini,OpenAI,0.40,1.60,2023-01-01,9999-12-31,high,https://developers.openai.com/api/docs/models/gpt-4.1-mini,
+o1-preview-2024-09-12,o1,OpenAI,15.00,60.00,2023-01-01,9999-12-31,high,https://developers.openai.com/api/docs/models/o1-preview.md,
+o1-mini-2024-09-12,o1-mini,OpenAI,3.00,12.00,2023-01-01,9999-12-31,high,https://venturebeat.com/ai/what-openais-new-o1-preview-and-o1-mini-models-mean-for-developers,Later cut to $1.10 / $4.40 (date not found; still $3 / $12 on 2025-01-31); all o1 calls in the sample are from 2024

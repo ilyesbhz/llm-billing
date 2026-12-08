@@ -1,0 +1,6 @@
+requête,durée (s),octets lus,octets (lisible),lignes lues,shuffle,jointures,durée vs réf. (%),octets vs réf. (%)
+Qa agrégat par modèle,0.51,215377510.4,205.4 Mio,1240520,3.5 Kio,—,100.0,100.0
+Qb un jour (filtre date),0.32,215377510.4,205.4 Mio,143284,0 o,—,63.6,100.0
+Qb un jour (+ partition),0.11,30408704.0,29.0 Mio,143284,0 o,—,21.6,14.1
+Qc jointure diffusée,0.47,215380377.6,205.4 Mio,1240535,3.1 Kio,BroadcastHashJoin,92.1,100.0
+Qc jointure tri-fusion,0.62,215380377.6,205.4 Mio,1240535,14.4 Mio,SortMergeJoin,120.9,100.0

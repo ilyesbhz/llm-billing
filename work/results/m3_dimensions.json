@@ -1,0 +1,31 @@
+{
+  "silver_calls": 1240520,
+  "dim_date": 760,
+  "dim_time": 24,
+  "dim_geo": 3123,
+  "dim_model": 15,
+  "dim_user": 411366,
+  "segment_thresholds": {
+    "p50": 1.0,
+    "p95": 3.0,
+    "p99.9": 71.0
+  },
+  "segments": {
+    "occasional": {
+      "users": 371084,
+      "pct_calls": 35.7
+    },
+    "regular": {
+      "users": 22596,
+      "pct_calls": 10.7
+    },
+    "power": {
+      "users": 17279,
+      "pct_calls": 35.8
+    },
+    "bot_suspect": {
+      "users": 407,
+      "pct_calls": 17.9
+    }
+  }
+}

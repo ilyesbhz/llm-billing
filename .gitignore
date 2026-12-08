@@ -1,0 +1,19 @@
+# Données (trop lourdes pour GitHub, régénérées par les notebooks)
+work/data/raw/
+work/data/silver/
+work/data/_manifeste.json
+
+# Tables Parquet écrites par les notebooks
+work/models/
+work/models_m8/
+work/sortie/*/
+work/results/_test.parquet/
+work/results/baseline_A/
+work/results/results_B/
+work/results/results_C/
+
+# Fichiers techniques
+.ipynb_checkpoints/
+__pycache__/
+*.crc
+.env

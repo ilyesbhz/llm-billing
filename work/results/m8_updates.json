@@ -1,0 +1,203 @@
+{
+  "S1": {
+    "date": "2024-11-01",
+    "model": "o1-mini-2024-09-12",
+    "price_before": [
+      3.0,
+      12.0
+    ],
+    "price_after": [
+      1.1,
+      4.4
+    ],
+    "cost_before": 18856.34,
+    "cost_after": 18608.63,
+    "saving": 247.71,
+    "calls_affected": 7337
+  },
+  "S2": {
+    "new_threshold_conversations": 22.0,
+    "users_reclassified": 1611
+  },
+  "S3": {
+    "family_renamed": [
+      "o1",
+      "o1-preview"
+    ]
+  },
+  "costs": [
+    {
+      "scenario": "S1",
+      "model": "A_star",
+      "seconds": 1.85,
+      "mb_written": 0.006,
+      "files_written": 1,
+      "rows_changed": 2,
+      "rows_rewritten": 16,
+      "write_amplification": 8.0,
+      "scope": "dim_model : 1 version ferm\u00e9e + 1 ajout\u00e9e"
+    },
+    {
+      "scenario": "S1",
+      "model": "B_wide",
+      "seconds": 4.4,
+      "mb_written": 20.133,
+      "files_written": 1,
+      "rows_changed": 7337,
+      "rows_rewritten": 143284,
+      "write_amplification": 19.5,
+      "scope": "1 partition(s) r\u00e9\u00e9crite(s) : [202411]"
+    },
+    {
+      "scenario": "S1",
+      "model": "C_agg",
+      "seconds": 6.57,
+      "mb_written": 0.038,
+      "files_written": 2,
+      "rows_changed": 2748,
+      "rows_rewritten": 2748,
+      "write_amplification": 1.0,
+      "scope": "agg_month_country + agg_segment reconstruits (relit tout le fait A)"
+    },
+    {
+      "scenario": "S2",
+      "model": "A_star",
+      "seconds": 2.98,
+      "mb_written": 36.168,
+      "files_written": 1,
+      "rows_changed": 1611,
+      "rows_rewritten": 411366,
+      "write_amplification": 255.3,
+      "scope": "dim_user r\u00e9\u00e9crite enti\u00e8rement"
+    },
+    {
+      "scenario": "S2",
+      "model": "B_wide",
+      "seconds": 10.33,
+      "mb_written": 156.368,
+      "files_written": 20,
+      "rows_changed": 139522,
+      "rows_rewritten": 1240407,
+      "write_amplification": 8.9,
+      "scope": "20 partition(s) r\u00e9\u00e9crite(s)"
+    },
+    {
+      "scenario": "S2",
+      "model": "C_agg",
+      "seconds": 4.64,
+      "mb_written": 0.002,
+      "files_written": 1,
+      "rows_changed": 4,
+      "rows_rewritten": 4,
+      "write_amplification": 1.0,
+      "scope": "agg_segment reconstruit (relit tout le fait A)"
+    },
+    {
+      "scenario": "S3",
+      "model": "A_star",
+      "seconds": 0.73,
+      "mb_written": 0.006,
+      "files_written": 1,
+      "rows_changed": 1,
+      "rows_rewritten": 16,
+      "write_amplification": 16.0,
+      "scope": "dim_model : famille renomm\u00e9e"
+    },
+    {
+      "scenario": "S3",
+      "model": "B_wide",
+      "seconds": 4.04,
+      "mb_written": 49.016,
+      "files_written": 3,
+      "rows_changed": 17013,
+      "rows_rewritten": 356706,
+      "write_amplification": 21.0,
+      "scope": "3 partition(s) r\u00e9\u00e9crite(s) : [202409, 202410, 202411]"
+    },
+    {
+      "scenario": "S3",
+      "model": "C_agg",
+      "seconds": 3.26,
+      "mb_written": 0.003,
+      "files_written": 1,
+      "rows_changed": 125,
+      "rows_rewritten": 125,
+      "write_amplification": 1.0,
+      "scope": "agg_week_family_latency reconstruit"
+    }
+  ],
+  "checks": [
+    {
+      "scenario": "S1",
+      "query": "Q1",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S1",
+      "query": "Q1",
+      "model": "C",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S1",
+      "query": "Q3",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S1",
+      "query": "Q3",
+      "model": "C",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S1",
+      "query": "Q5",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S1",
+      "query": "Q6",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S2",
+      "query": "Q3",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S2",
+      "query": "Q3",
+      "model": "C",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S2",
+      "query": "Q5",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S3",
+      "query": "Q2",
+      "model": "B",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S3",
+      "query": "Q2",
+      "model": "C",
+      "status": "PASS"
+    },
+    {
+      "scenario": "S3",
+      "query": "Q6",
+      "model": "B",
+      "status": "PASS"
+    }
+  ]
+}

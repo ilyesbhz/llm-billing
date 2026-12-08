@@ -1,0 +1,95 @@
+{
+  "build_seconds": {
+    "agg_month_country": 4.11,
+    "agg_week_family_latency": 2.1,
+    "agg_segment": 2.87,
+    "agg_day_users": 3.2
+  },
+  "rows": {
+    "agg_month_country": 2744,
+    "agg_week_family_latency": 125,
+    "agg_segment": 4,
+    "agg_day_users": 306
+  },
+  "size_mb": {
+    "C": {
+      "agg_month_country": 0.036,
+      "agg_week_family_latency": 0.003,
+      "agg_segment": 0.002,
+      "agg_day_users": 0.379,
+      "TOTAL": 0.42
+    },
+    "A_total": 181.2,
+    "B": 156.4
+  },
+  "checks_vs_A": [
+    {
+      "query": "Q1",
+      "status": "PASS",
+      "rows_A": 2744,
+      "rows_new": 2744,
+      "only_in_A": 0,
+      "only_in_new": 0,
+      "max_rel_diff": {
+        "calls": 0.0,
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query": "Q2",
+      "status": "PASS",
+      "rows_A": 125,
+      "rows_new": 125,
+      "only_in_A": 0,
+      "only_in_new": 0,
+      "max_rel_diff": {
+        "calls": 0.0,
+        "p95_latency_s": 0.0
+      }
+    },
+    {
+      "query": "Q3",
+      "status": "PASS",
+      "rows_A": 4,
+      "rows_new": 4,
+      "only_in_A": 0,
+      "only_in_new": 0,
+      "max_rel_diff": {
+        "users": 0.0,
+        "calls": 0.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0,
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query": "Q4",
+      "status": "PASS",
+      "rows_A": 306,
+      "rows_new": 306,
+      "only_in_A": 0,
+      "only_in_new": 0,
+      "max_rel_diff": {
+        "active_users": 0.0,
+        "calls": 0.0
+      }
+    },
+    {
+      "query": "Q5",
+      "status": "NOT_COVERED"
+    },
+    {
+      "query": "Q6",
+      "status": "NOT_COVERED"
+    }
+  ],
+  "additive_cost_max_diff": 3.637978807091713e-12,
+  "p95_rollup_error_pct": {
+    "mean_abs_err_pct": 7.3,
+    "max_abs_err_pct": 45.2
+  },
+  "distinct_rollup": {
+    "sum_overcount_mean_pct": 31.0,
+    "hll_mean_abs_err_pct": 0.84
+  }
+}

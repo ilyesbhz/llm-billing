@@ -1,0 +1,10 @@
+scenario,model,seconds,mb_written,files_written,rows_changed,rows_rewritten,write_amplification,scope
+S1,A_star,1.85,0.006,1,2,16,8.0,dim_model : 1 version fermée + 1 ajoutée
+S1,B_wide,4.4,20.133,1,7337,143284,19.5,1 partition(s) réécrite(s) : [202411]
+S1,C_agg,6.57,0.038,2,2748,2748,1.0,agg_month_country + agg_segment reconstruits (relit tout le fait A)
+S2,A_star,2.98,36.168,1,1611,411366,255.3,dim_user réécrite entièrement
+S2,B_wide,10.33,156.368,20,139522,1240407,8.9,20 partition(s) réécrite(s)
+S2,C_agg,4.64,0.002,1,4,4,1.0,agg_segment reconstruit (relit tout le fait A)
+S3,A_star,0.73,0.006,1,1,16,16.0,dim_model : famille renommée
+S3,B_wide,4.04,49.016,3,17013,356706,21.0,"3 partition(s) réécrite(s) : [202409, 202410, 202411]"
+S3,C_agg,3.26,0.003,1,125,125,1.0,agg_week_family_latency reconstruit

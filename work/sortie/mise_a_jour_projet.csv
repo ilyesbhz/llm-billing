@@ -1,0 +1,9 @@
+scénario,modèle,octets à réécrire,part du modèle (%),octets
+7.a segment de l'utilisateur,A (dim_utilisateur),29.4 Mio,14.2,30807103
+7.a segment de l'utilisateur,B (table large),20.8 Mio,12.9,21850328
+7.a segment de l'utilisateur,C1 (utilisateur-jour),1.1 Mio,12.5,1191722
+7.a segment de l'utilisateur,C2 (modèle-jour),0 o,0.0,0
+7.b baisse de prix o1-mini,A (dim_modele),2.9 Kio,0.0,2925
+7.b baisse de prix o1-mini,B (table large),161.9 Mio,100.0,169804469
+7.b baisse de prix o1-mini,C1 (utilisateur-jour),9.1 Mio,100.0,9559827
+7.b baisse de prix o1-mini,C2 (modèle-jour),607.2 Kio,100.0,621746

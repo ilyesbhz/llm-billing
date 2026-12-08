@@ -1,0 +1,26 @@
+{
+  "raw_conversations": 744155,
+  "exact_duplicate_conversations_removed": 48,
+  "key_collisions_suffixed": 14,
+  "conversations_kept": 744107,
+  "raw_calls": 1240530,
+  "input_estimate_validation_o1": {
+    "n": 31853,
+    "corr": 0.98,
+    "ratio_est_real_p10_p25_p50_p75_p90": [
+      0.35294117647058826,
+      0.6206896551724138,
+      0.8133047210300429,
+      0.9523809523809523,
+      1.0610871905274488
+    ],
+    "ratio_of_totals": 0.923
+  },
+  "filter_null_ts": 0,
+  "filter_latency_out_of_range": 10,
+  "filter_null_tokens": 0,
+  "silver_calls": 1240520,
+  "raw_size_mb": 3508,
+  "silver_size_mb": 217,
+  "silver_parquet_files": 22
+}

@@ -1,0 +1,22 @@
+{
+  "fact_rows": 1240520,
+  "silver_rows": 1240520,
+  "size_mb": {
+    "fact_api_calls": 144.92,
+    "dim_date": 0.01,
+    "dim_time": 0.0,
+    "dim_geo": 0.05,
+    "dim_model": 0.01,
+    "dim_user": 36.17,
+    "TOTAL": 181.16
+  },
+  "total_cost_usd": 18856.34,
+  "indicative_seconds": {
+    "Q1": 1.73,
+    "Q2": 1.69,
+    "Q3": 2.25,
+    "Q4": 1.16,
+    "Q5": 1.16,
+    "Q6": 2.04
+  }
+}
