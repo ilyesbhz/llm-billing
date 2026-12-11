@@ -1,5 +1,26 @@
 {
-  "files": 20,
+  "files": [
+    "data/train-00000-of-00086.parquet",
+    "data/train-00004-of-00086.parquet",
+    "data/train-00008-of-00086.parquet",
+    "data/train-00012-of-00086.parquet",
+    "data/train-00016-of-00086.parquet",
+    "data/train-00020-of-00086.parquet",
+    "data/train-00024-of-00086.parquet",
+    "data/train-00028-of-00086.parquet",
+    "data/train-00032-of-00086.parquet",
+    "data/train-00036-of-00086.parquet",
+    "data/train-00040-of-00086.parquet",
+    "data/train-00044-of-00086.parquet",
+    "data/train-00048-of-00086.parquet",
+    "data/train-00052-of-00086.parquet",
+    "data/train-00056-of-00086.parquet",
+    "data/train-00060-of-00086.parquet",
+    "data/train-00064-of-00086.parquet",
+    "data/train-00068-of-00086.parquet",
+    "data/train-00072-of-00086.parquet",
+    "data/train-00076-of-00086.parquet"
+  ],
   "n_conversations": 744155,
   "n_calls": 1240578,
   "date_min": "2023-04-09 00:03:20",
@@ -63,6 +84,8 @@
   ],
   "duplicated_hashes": 9189,
   "conversations_with_duplicated_hash": 80651,
-  "token_counter_o1_constant": 1,
-  "user_token_counter_filled_pct": 0.0
+  "max_hash_repeats": 7553,
+  "o1_token_counter_values": [
+    1
+  ]
 }
